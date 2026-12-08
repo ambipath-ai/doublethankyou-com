@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoubleThankYou: an AI agent for your business</title>
+<meta name="description" content="Win and retain customers in the agentic economy. DoubleThankYou makes sure customers' AI agents can find your business, get a real answer from it, and choose it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/mark.svg">
+
+</head>
+<body>
+<div class="shimmer" aria-hidden="true"><i></i></div>
+<header class="wrap nav"><a class="brand" href="index.html" aria-label="DoubleThankYou home"><svg class="mark" viewBox="0 0 124 80" aria-hidden="true"><path d="M33 4 H55 V26 A22 22 0 1 1 33 4 Z" fill="#17181b"/><path d="M33 23 Q41 33 49 23" stroke="#8f9bf0" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M91 18 H69 V40 A22 22 0 1 0 91 18 Z" fill="#17181b"/><path d="M75 37 Q83 47 91 37" stroke="#d6f84c" stroke-width="6.5" fill="none" stroke-linecap="round"/><ellipse cx="62" cy="74" rx="44" ry="3.6" fill="#8f9bf0" opacity=".55"/></svg>DoubleThankYou</a><nav class="nav-links" aria-label="Main"><a href="ai-visibility.html">AI visibility<span class="free">Free</span></a><a href="agent.html">Your agent</a><a href="exchange.html">The exchange</a><a href="playbooks.html">Playbooks</a><a class="btn btn-ink" href="early-access.html">Join early access</a></nav></header>
+<main>
+<div class="wrap page-top">
+  <span class="pill"><b aria-hidden="true"></b>Now in early access</span>
+  <h1><span>Your customers have AI agents now.</span> <span class="soft">Your business needs one too.</span></h1>
+  <p class="lede">People are starting to ask AI assistants to find and book for them. <strong>DoubleThankYou helps those agents find your business, get a real answer from it, and pick you when you're the best fit.</strong></p>
+
+  <form class="check" data-check novalidate>
+    <label class="sr" for="h-site">Your website</label><input id="h-site" name="site" type="text" inputmode="url" placeholder="yourbusiness.com">
+    <label class="sr" for="h-email">Your email</label><input id="h-email" name="email" type="email" placeholder="you@email.com">
+    <button class="btn btn-lime" type="submit">Check my business, free</button>
+  </form>
+  <div class="form-note" role="status"></div>
+  <p class="sub-cta">The free AI visibility check shows whether AI names you, and whether an agent could book you. Ready for your own agent? <a href="early-access.html">Join early access</a></p>
+</div>
+
+<!-- The aha: one customer request, two outcomes -->
+<div class="wrap">
+  <div class="demo" id="demo">
+    <div class="demo-bar">
+      <div class="demo-title">
+        <strong>Same request, two outcomes.</strong>
+        <span>Pick how you sell, then flip the switch.</span>
+      </div>
+      <div class="biz" role="group" aria-label="How you sell">
+        <button type="button" data-biz="book" aria-pressed="true">Book a time<small>Hotels, venues, salons, clinics</small></button>
+        <button type="button" data-biz="quote" aria-pressed="false">Quote a job<small>Home services, movers, caterers, auto</small></button>
+        <button type="button" data-biz="client" aria-pressed="false">Win a client<small>Law firms, accountants, agencies, IT</small></button>
+        <button type="button" data-biz="sell" aria-pressed="false">Sell products<small>Online stores, jewelers, wholesale</small></button>
+      </div>
+    </div>
+
+    <div class="flip" role="group" aria-label="Show outcome">
+      <button type="button" data-mode="today" aria-pressed="true">Today</button>
+      <button type="button" data-mode="dty" aria-pressed="false">With DoubleThankYou</button>
+    </div>
+
+    <div class="demo-grid" aria-live="polite">
+      <div class="ask">
+        <div class="label">Your customer asks their AI</div>
+        <p class="ask-text" id="ask-text"></p>
+        <div class="label" style="margin-top:22px">Their agent goes to work</div>
+        <ol class="trace" id="trace"></ol>
+      </div>
+      <div class="outcome" id="outcome"></div>
+    </div>
+  </div>
+</div>
+
+<!-- The spine: how an agent shops, and where we fit -->
+<section class="wrap" id="how">
+  <h2>How an AI agent shops for your customer</h2>
+  <p class="intro">When someone asks an AI to find and book something, their agent does four things. A business can lose the customer at each one.</p>
+  <div class="seq spine">
+    <div>
+      <div class="n">1</div><h3>It reads the web</h3>
+      <p>It looks for your services, prices, area and open dates.</p>
+      <p class="lose">If it can't read them, you're not on its list.</p>
+      <a class="fix" href="ai-visibility.html"><span class="chip l">AI visibility check, free</span> makes you readable</a>
+    </div>
+    <div>
+      <div class="n">2</div><h3>It asks</h3>
+      <p>It sends questions to the businesses on its list.</p>
+      <p class="lose">A website can't answer back, so it moves on.</p>
+      <a class="fix" href="agent.html"><span class="chip l">Your agent</span> answers for you</a>
+    </div>
+    <div>
+      <div class="n">3</div><h3>It compares</h3>
+      <p>It weighs offers on fit, price and track record.</p>
+      <p class="lose">It can only compare who it found, often the biggest names.</p>
+      <a class="fix" href="exchange.html"><span class="chip l">The exchange</span> puts you in every comparison that fits</a>
+    </div>
+    <div>
+      <div class="n">4</div><h3>It books and remembers</h3>
+      <p>It confirms the job and remembers how it went.</p>
+      <p class="lose">A guest checkout tells you nothing, and the customer drifts.</p>
+      <a class="fix" href="agent.html#remember"><span class="chip l">Your agent</span> remembers them, with consent</a>
+    </div>
+  </div>
+</section>
+
+<!-- Product 1 -->
+<section class="wrap">
+  <div class="split product">
+    <div>
+      <span class="chip l">AI visibility, free</span>
+      <h2>Be found when customers ask AI.</h2>
+      <p class="intro">Agents read your website before they decide who to ask. The free AI visibility check shows whether AI names you when a customer asks, and whether an agent could get your price and book you. Then one free prompt writes the two things agents look for: a short summary file called llms.txt, and a page of your facts.</p>
+      <p class="links"><a class="btn btn-ink" href="ai-visibility.html">How the free check works</a></p>
+    </div>
+    <div class="report">
+      <div class="report-head"><strong>AI visibility check</strong><span>Example report</span></div>
+      <div class="scores"><div class="score"><b>2 of 10</b><span><strong>Visibility.</strong> Times AI named this business when a customer asked</span></div><div class="score"><b>1 of 4</b><span><strong>Readiness.</strong> What an agent can do: find a price, an open date, a way to book, someone to ask</span></div></div>
+      <div class="mini">
+        <div class="row"><span>Services</span><span class="ok">Found</span></div>
+        <div class="row"><span>Price ranges</span><span class="no">Missing</span></div>
+        <div class="row"><span>Open dates</span><span class="no">Missing</span></div>
+        <div class="row"><span>A way to ask or book</span><span class="no">Phone only</span></div>
+      </div>
+      <div class="files"><span class="file">llms.txt</span><span class="file">business-facts.md</span><span>Written for you by one prompt</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Product 2 -->
+<section class="wrap">
+  <div class="split product flipped">
+    <div class="agent-visual">
+      <div class="wire" style="background:#fff;border-radius:18px;padding:16px">
+        <div class="w c"><div class="w-head"><span class="w-type">Request</span>Customer's agent</div><div class="w-fields"><span>Bathroom remodel</span><span>March start</span><span class="private">Budget: kept private</span></div></div>
+        <div class="w b"><div class="w-head"><span class="w-type">Offer</span>Your agent<span class="w-sig">Signed</span></div><div class="w-fields"><span>$23,000 to $26,000</span><span>Site visit Thu 10am</span></div></div>
+      </div>
+      <div class="rulecard">
+        <div class="rc-title">Your rules</div>
+        <div class="mini">
+          <div class="row"><span>Bathroom remodels</span><span class="ok">$23k to $26k</span></div>
+          <div class="row"><span>Site visits</span><span class="ok">Tue to Thu</span></div>
+          <div class="row"><span>Ask me before</span><span class="ok">Any discount</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="chip l">Your agent</span>
+      <h2>Answer every agent, even when you're on a job.</h2>
+      <p class="intro">Your agent learns from your records and follows your rules. It answers people on your website and customers' agents at its own address. It quotes, books and remembers returning customers, with their consent. Anything outside your rules comes to your phone.</p>
+      <p class="links"><a class="btn btn-ink" href="agent.html">Meet your agent</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Product 3 -->
+<section class="wrap">
+  <div class="split product">
+    <div>
+      <span class="chip l">The exchange</span>
+      <h2>Be in every comparison that fits.</h2>
+      <p class="intro">Today a customer's agent can only ask the businesses it happens to find. The exchange is one neutral place where it sends a request once and hears back from every business that fits. Your agent answers with an offer, the customer's agent compares on fit and track record, and you pay only when the work is booked. Nobody can buy a higher place. It opens after early access.</p>
+      <p class="links"><a class="btn btn-ink" href="exchange.html">How the exchange works</a></p>
+    </div>
+    <div class="board">
+      <div class="board-req"><span class="label">One request</span>Kitchen remodel: galley layout, keep the cabinets. Start the week of March 3. $40,000 to $50,000.</div>
+      <ol class="offers">
+        <li class="top"><b>1</b><div><strong>Your business</strong><span>$44,500, starts March 3. Kept every promise on 37 jobs.</span></div></li>
+        <li><b>2</b><div><strong>Another remodeler</strong><span>$46,000, starts March 17.</span></div></li>
+        <li><b>3</b><div><strong>A national franchise</strong><span>Price after a site visit. No start date.</span></div></li>
+      </ol>
+      <div class="board-foot">Ranked on fit and record.</div>
+    </div>
+  </div>
+</section>
+
+<!-- The name -->
+<section class="wrap">
+  <div class="split thanks-block">
+    <div>
+      <h2>Why we're called DoubleThankYou</h2>
+      <p class="intro">Every job should end with two thank yous. The customer thanks you for doing what you promised. You thank them for coming back.</p>
+    </div>
+    <div class="pair" aria-hidden="true">
+      <div class="note c">Thank you for doing exactly what you promised.<small>From your customer</small></div>
+      <div class="note b">Thank you for coming back to us.<small>From you</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- Questions -->
+<section class="wrap" id="faq">
+  <h2>Questions owners ask</h2>
+  <div class="faq">
+    <details><summary>Are customers really using AI agents to buy?</summary><p>Yes, and fast. On Black Friday 2026, Akamai counted 65 million requests from AI agents across its North American holiday accounts, up from nearly 4 million a year earlier. Most of that is shopping and travel today. We think services are next, and we want your business ready.</p></details>
+    <details><summary>What kinds of businesses is this for?</summary><p>Any business a customer's agent might shop with. We think in four groups, because the agent's job differs: businesses that book a time (hotels, tours, venues, salons, clinics), businesses that quote a job (home services, movers, caterers, auto repair), businesses that win clients (law firms, accountants, agencies, IT services, consultants, tutors), and businesses that sell products (online stores, jewelers, furniture, wholesale suppliers). <a class="textlink" href="playbooks.html">See the playbooks</a></p></details>
+    <details><summary>Is this live?</summary><p>We're in early access. The free check and the prompt work today. Our team runs the check for now and emails you the report. Business agents are being set up with early access businesses first, and the exchange opens after that.</p></details>
+    <details><summary>What does it cost?</summary><p>The AI visibility check and the prompt are free. Pricing for your agent is being set with early access businesses. On the exchange, you pay only when work is booked, never for leads or a higher place.</p></details>
+    <details><summary>Will the agent promise things I can't deliver?</summary><p>It's built to offer only what your rules allow: your prices, your dates, your promises. Discounts, unusual requests or anything outside your rules come to your phone before it answers. During early access we test it with you before it talks to anyone.</p></details>
+    <details><summary>Which AI agents is this for?</summary><p>Any assistant your customers use to find and book, such as ChatGPT, Gemini or Claude. Your facts help any agent that reads the web. Your agent's own web address and the exchange are for agents that can send a request directly.</p></details>
+    <details><summary>Do I need a website?</summary><p>It helps, because agents read it first. If you don't have one, your agent can still have its own address that customers' agents can reach.</p></details>
+    <details><summary>How much work is setup?</summary><p>Most of it is telling your agent your services, prices, calendar and rules. During early access we do it with you.</p></details>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="close">
+    <h2>Start by seeing what agents see.</h2>
+    <p class="intro">The check is free and takes one form. If you're ready for your own agent, join early access.</p>
+    <div class="close-actions"><a class="btn btn-lime" href="ai-visibility.html#check">Check my business, free</a><a class="btn btn-line" href="early-access.html">Join early access</a></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var D = {
+    book: {
+      list: ["A chain hotel nearby", "A big travel site's top pick", "A vacation rental"],
+      ask: "Find a quiet hotel in Fredericksburg for October 10 to 12, under $300 a night, with a soaking tub.",
+      today: { found: ["Photos and amenities: found"], missing: ["Rates for those dates: only on travel sites", "Which rooms have a tub: not listed", "A way to book direct: phone only"],
+               outcome: "It booked a chain hotel through a travel site.", sting: "You were never asked." },
+      dty: { found: ["Rooms, rates and amenities: found", "Sent a request to your agent at yourhotel.agent"],
+             wire: [["c", "Request", ["2 nights, Oct 10 to 12", "Soaking tub", "Quiet room", "Budget: kept private"]],
+                    ["b", "Offer", ["Garden Suite, soaking tub", "$285 a night", "Breakfast included", "Held 24 hours"], "Signed"],
+                    ["c", "Counter", ["$260 a night"]],
+                    ["b", "Best and final", ["$285 a night", "Plus late checkout"], "Signed"],
+                    ["c", "Accept", ["Garden Suite, Oct 10 to 12"]],
+                    ["done", "Booked", ["$570, direct", "No travel site commission"]]],
+             phone: "<b>Direct booking from a guest's agent.</b> Garden Suite, October 10 to 12, $570. No travel site commission.",
+             thanks: ["Thanks for the quietest weekend we've had in years.", "Thanks for booking with us directly."] } },
+    quote: {
+      list: ["A remodeler with prices online", "A national franchise", "A remodeler with online booking"],
+      ask: "Find someone to redo our bathroom with a walk-in shower. Start in March, around $25,000.",
+      today: { found: ["Services: bathroom remodels"], missing: ["Price range: not listed", "Open dates: not listed", "A way to ask: phone only"],
+               outcome: "It shortlisted three other remodelers it could read.", sting: "You were never asked." },
+      dty: { found: ["Services, price ranges and area: found", "Sent a request to your agent at yourbusiness.agent"],
+             wire: [["c", "Request", ["Bathroom remodel", "Walk-in shower", "Start in March", "Budget: kept private"]],
+                    ["b", "Offer", ["$23,000 to $26,000 range", "Site visit Thu 10am", "Firm price after the visit"], "Signed"],
+                    ["c", "Accept", ["Site visit Thu 10am"]],
+                    ["done", "Booked", ["On your calendar", "While you were on another job"]]],
+             phone: "<b>Booked while you were on site.</b> Site visit Thu 10am, bath remodel.",
+             thanks: ["Thanks for showing up when you said you would.", "Thanks for trusting us with your home."] } },
+    client: {
+      list: ["A national tax chain", "An online filing service", "A firm with online booking"],
+      ask: "Find an accountant for our S-corp's tax return. Two owners, books in QuickBooks, and it has to be filed by March 15.",
+      today: { found: ["Services: business tax returns"], missing: ["Fees: not listed", "Taking new clients: unknown", "A way to book a call: contact form"],
+               outcome: "It booked a national tax chain with posted prices.", sting: "You were never asked." },
+      dty: { found: ["Services, fees and deadlines: found", "Sent a request to your agent at yourfirm.agent"],
+             wire: [["c", "Request", ["S-corp return, 2 owners", "QuickBooks", "Filed by March 15", "Budget: kept private"]],
+                    ["b", "Offer", ["$2,400 flat, 2 K-1s included", "Filed by March 10", "Intake call Tue 3pm"], "Signed"],
+                    ["c", "Accept", ["Intake call Tue 3pm"]],
+                    ["done", "Booked", ["New client", "Engagement letter sent"]]],
+             phone: "<b>New client from a business owner's agent.</b> S-corp return, $2,400. Intake call Tue 3pm.",
+             thanks: ["Thanks for filing early. First time in years.", "Thanks for staying with us next year."] } },
+    sell: {
+      list: ["A national jewelry brand", "An online ring store", "A department store"],
+      ask: "Find an anniversary gift for my wife, under $800. We bought her ring from the same jeweler last year.",
+      today: { found: ["Product pages: found"], missing: ["That she's a returning customer: unknown", "Her size and taste: unknown", "Member price: not offered"],
+               outcome: "It bought from a big brand with listings it could read.", sting: "Your returning customer looked like a stranger." },
+      dty: { found: ["Customer shared her history, with consent", "Sent a request to your agent at yourstore.agent"],
+             wire: [["c", "Request", ["Anniversary gift", "Returning customer, shared with consent", "Budget: kept private"]],
+                    ["b", "Offer", ["3 yellow gold pieces, size 6", "Member price", "Free gift wrap"], "Signed"],
+                    ["c", "Accept", ["Piece 2, gift wrapped"]],
+                    ["done", "Ordered", ["Member price applied", "Card added, with your OK"]]],
+             phone: "<b>A returning customer is ordering.</b> Add a handwritten anniversary card?",
+             thanks: ["Thanks, she loved it.", "Thanks for coming back to us."] } }
+  };
+
+  var biz = "book", mode = "today", touched = false, autoTimer;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function render() {
+    var d = D[biz], m = d[mode];
+    document.getElementById("demo").setAttribute("data-mode", mode);
+    $("ask-text").textContent = "“" + d.ask + "”";
+    var tr = "";
+    if (mode === "today") {
+      tr += m.found.map(function (x) { return '<li class="t-ok">Read your website. ' + x + "</li>"; }).join("");
+      tr += m.missing.map(function (x) { return '<li class="t-no">' + x + "</li>"; }).join("");
+    } else {
+      tr += m.found.map(function (x) { return '<li class="t-ok">' + x + "</li>"; }).join("");
+    }
+    $("trace").innerHTML = tr;
+    var out;
+    if (mode === "today") {
+      out = '<div class="lost"><div class="label">What happens</div><p class="lost-out">' + d.today.outcome + '</p><p class="sting">' + d.today.sting + '</p>' +
+            '<ul class="shortlist"><li><span>' + d.list[0] + '</span><span>Asked</span></li><li><span>' + d.list[1] + '</span><span>Asked</span></li><li><span>' + d.list[2] + '</span><span>Asked</span></li><li class="you"><span>Your business</span><span>Not on the list</span></li></ul>' +
+            '<p class="lost-foot">Nothing on your side was wrong. Your business just couldn\'t answer.</p></div>';
+    } else {
+      out = '<div class="won"><div class="label">What happens between the two agents</div><div class="wire">' +
+        m.wire.map(function (w) {
+          var from = w[0] === "c" ? "Customer's agent" : w[0] === "b" ? "Your agent" : "";
+          return '<div class="w ' + w[0] + '"><div class="w-head"><span class="w-type">' + w[1] + "</span>" + from + (w[3] ? '<span class="w-sig">' + w[3] + "</span>" : "") + '</div><div class="w-fields">' +
+            w[2].map(function (f) { return '<span' + (/kept private/.test(f) ? ' class="private"' : "") + ">" + f + "</span>"; }).join("") + "</div></div>";
+        }).join("") +
+        '</div><div class="phone"><span>Your phone</span>' + m.phone + '</div><div class="thanks2"><div class="note c">' + m.thanks[0] + '<small>Your customer, later</small></div><div class="note b">' + m.thanks[1] + "<small>You</small></div></div></div>";
+    }
+    $("outcome").innerHTML = out;
+    var items = document.querySelectorAll("#trace li, #outcome .w, #outcome .phone, #outcome .note, #outcome .lost > *");
+    items.forEach(function (el, i) {
+      if (reduce) { el.classList.add("in"); return; }
+      setTimeout(function () { el.classList.add("in"); }, 120 + i * 260);
+    });
+    document.querySelectorAll("[data-biz]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.biz === biz ? "true" : "false"); });
+    document.querySelectorAll("[data-mode]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.mode === mode ? "true" : "false"); });
+  }
+
+  document.querySelectorAll("[data-biz]").forEach(function (b) {
+    b.addEventListener("click", function () { touched = true; clearTimeout(autoTimer); biz = b.dataset.biz; mode = "today"; render(); autoFlip(); });
+  });
+  document.querySelectorAll("[data-mode]").forEach(function (b) {
+    b.addEventListener("click", function () { touched = true; clearTimeout(autoTimer); mode = b.dataset.mode; render(); });
+  });
+  function autoFlip() { if (reduce) return; autoTimer = setTimeout(function () { mode = "dty"; render(); }, 4200); }
+  render(); autoFlip();
+})();
+</script>
+
+</main>
+
+<div class="wrap"><hr class="rule"></div>
+<footer class="wrap">
+  <div><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 124 80" aria-hidden="true"><path d="M33 4 H55 V26 A22 22 0 1 1 33 4 Z" fill="#17181b"/><path d="M33 23 Q41 33 49 23" stroke="#8f9bf0" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M91 18 H69 V40 A22 22 0 1 0 91 18 Z" fill="#17181b"/><path d="M75 37 Q83 47 91 37" stroke="#d6f84c" stroke-width="6.5" fill="none" stroke-linecap="round"/><ellipse cx="62" cy="74" rx="44" ry="3.6" fill="#8f9bf0" opacity=".55"/></svg>DoubleThankYou</a><p>Win and retain customers in the agentic economy.</p></div>
+  <div><h4>Product</h4><ul><li><a href="ai-visibility.html">AI visibility check, free</a></li><li><a href="agent.html">Your agent</a></li><li><a href="exchange.html">The exchange</a></li></ul></div>
+  <div><h4>Learn</h4><ul><li><a href="playbooks.html">Playbooks</a></li><li><a href="index.html#faq">Questions</a></li><li><a href="developers.html">For developers</a></li><li><a href="https://agenticeconomy.substack.com">Writing on Substack</a></li></ul></div>
+  <div><h4>Talk to us</h4><ul><li><a href="early-access.html">Join early access</a></li><li><a href="mailto:hello@doublethankyou.com">hello@doublethankyou.com</a></li></ul></div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

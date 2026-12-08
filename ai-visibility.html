@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI visibility check: be found when customers ask AI | DoubleThankYou</title>
+<meta name="description" content="Free AI visibility check: see whether AI names your business when customers ask, and whether an agent could get your price and book you. One prompt writes the fix.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/mark.svg">
+
+</head>
+<body>
+<div class="shimmer" aria-hidden="true"><i></i></div>
+<header class="wrap nav"><a class="brand" href="index.html" aria-label="DoubleThankYou home"><svg class="mark" viewBox="0 0 124 80" aria-hidden="true"><path d="M33 4 H55 V26 A22 22 0 1 1 33 4 Z" fill="#17181b"/><path d="M33 23 Q41 33 49 23" stroke="#8f9bf0" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M91 18 H69 V40 A22 22 0 1 0 91 18 Z" fill="#17181b"/><path d="M75 37 Q83 47 91 37" stroke="#d6f84c" stroke-width="6.5" fill="none" stroke-linecap="round"/><ellipse cx="62" cy="74" rx="44" ry="3.6" fill="#8f9bf0" opacity=".55"/></svg>DoubleThankYou</a><nav class="nav-links" aria-label="Main"><a href="ai-visibility.html" aria-current="page">AI visibility<span class="free">Free</span></a><a href="agent.html">Your agent</a><a href="exchange.html">The exchange</a><a href="playbooks.html">Playbooks</a><a class="btn btn-ink" href="early-access.html">Join early access</a></nav></header>
+<main>
+<div class="wrap page-top">
+  <span class="pill"><b aria-hidden="true"></b>Free AI visibility check, no account needed</span>
+  <h1><span>Be found when customers ask AI.</span></h1>
+  <p class="lede">Before an AI agent asks anyone, it reads the web. If it can't find your services, prices, area and open dates, it moves on to a business it can read. <strong>The free AI visibility check shows you what agents see, and the prompt gives you the fix.</strong></p>
+  <form class="check" id="check" data-check novalidate>
+    <label class="sr" for="d-site">Your website</label><input id="d-site" name="site" type="text" inputmode="url" placeholder="yourbusiness.com">
+    <label class="sr" for="d-email">Your email</label><input id="d-email" name="email" type="email" placeholder="you@email.com">
+    <button class="btn btn-lime" type="submit">Check my business, free</button>
+  </form>
+  <div class="form-note" role="status"></div>
+  <p class="sub-cta">Your report arrives by email. Our team runs each check during early access.</p>
+</div>
+
+<section class="wrap">
+  <h2>What an AI agent looks for</h2>
+  <p class="intro">When a customer asks for "a bathroom remodeler near me who can start in March", the agent needs facts it can read without calling you.</p>
+  <div class="facts">
+    <div><h3>What you do</h3><p>The jobs or products you offer, in plain words.</p></div>
+    <div><h3>What it costs</h3><p>Prices, or honest ranges for work you quote by the job.</p></div>
+    <div><h3>Where you work</h3><p>Your service area or where customers find you.</p></div>
+    <div><h3>When you're free</h3><p>Open dates, or how far ahead you book.</p></div>
+    <div><h3>How to ask or book</h3><p>A way to get a quote or hold a date that isn't only a phone number.</p></div>
+    <div><h3>What you promise</h3><p>Deposits, cancellations, warranties and what customers say.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="split">
+    <div>
+      <span class="chip l">Step 1</span>
+      <h2 style="margin-top:16px">Two scores: visibility and readiness</h2>
+      <p class="intro">We ask the AI assistants your customers use the questions your customers ask, and read your website the way an agent does. Your report shows:</p>
+      <ul class="ticks">
+        <li><strong>Visibility:</strong> how often AI names you when different kinds of customers ask for what you do. Most visibility tools stop here.</li>
+        <li><strong>Readiness:</strong> whether an agent can act once it finds you: read your price, see an open date, book, and get an answer to a question.</li>
+        <li>Which of the six facts agents can find, and what to fix first</li>
+      </ul>
+    </div>
+    <div class="report">
+      <div class="report-head"><strong>AI visibility check: a bathroom remodeler</strong><span>Example report</span></div>
+      <div class="scores"><div class="score"><b>2 of 10</b><span><strong>Visibility.</strong> Times AI named this business when a customer asked for a bathroom remodeler in Austin</span></div><div class="score"><b>1 of 4</b><span><strong>Readiness.</strong> An agent could find the services, but no price, open date, way to book or anyone to ask</span></div></div>
+      <div class="mini">
+        <div class="row"><span>What you do</span><span class="ok">Found</span></div>
+        <div class="row"><span>What it costs</span><span class="no">Missing</span></div>
+        <div class="row"><span>Where you work</span><span class="ok">Found</span></div>
+        <div class="row"><span>When you're free</span><span class="no">Missing</span></div>
+        <div class="row"><span>How to ask or book</span><span class="no">Phone only</span></div>
+        <div class="row"><span>What you promise</span><span class="ok">Found</span></div>
+      </div>
+      <div class="fixfirst"><strong>Fix first:</strong> publish price ranges for your three most common jobs.</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="fix">
+  <div class="split">
+    <div>
+      <span class="chip l">Step 2</span>
+      <h2 style="margin-top:16px">Fix it with one prompt</h2>
+      <p class="intro">Copy the prompt into ChatGPT, Claude or Gemini. It reads your website and writes four things agents look for: <code>llms.txt</code>, a short summary; a facts page with the six facts in plain words; structured data that search engines and agents read; and <code>robots.txt</code> lines that let AI assistants in.</p>
+      <ol class="howto">
+        <li>Copy the prompt and paste it into your AI assistant with your website address.</li>
+        <li>Fill in anything marked [ask the owner].</li>
+        <li>Add each piece where the answer says: <code>llms.txt</code> at yourbusiness.com/llms.txt, the facts as a page linked from your homepage, the structured data in your homepage's code, and the lines in <code>robots.txt</code>. If your site builder can't host a file, the facts page and structured data still help. We'll help during early access.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="prompt light" id="prompt">Read my business website at [your website]. Then write four things I can add to my site so AI agents can find, understand and book my business.
+
+1. llms.txt: a short plain-text summary of who we are, what we do, where we work, and links to our most useful pages.
+
+2. A facts page: our services, typical prices or price ranges, service area, hours, how far ahead we book, how to ask for a quote or booking, and our policies on deposits, cancellations and warranties.
+
+3. Structured data: a schema.org JSON-LD block for my homepage, using LocalBusiness or the closest type, with our services, price ranges, service area, hours and how to book.
+
+4. robots.txt lines that let AI assistants read my site: allow GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot and PerplexityBot.
+
+Use only facts from my website. Where something is missing, write [ask the owner] instead of guessing. Keep the language plain, and tell me where each piece goes on my site.</div>
+      <button class="btn btn-ink" type="button" data-copy="prompt" style="margin-top:14px">Copy prompt</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Beyond your website</h2>
+  <p class="intro">Agents also read what others say about you. These matter as much as your own pages.</p>
+  <div class="facts">
+    <div><h3>Your Google Business Profile</h3><p>Google Maps and AI Mode read it for hours, area, photos and reviews. Keep it complete, and once you have your own agent, point its booking link there.</p></div>
+    <div><h3>Reviews where agents look</h3><p>Google, Yelp and the directories for your trade. Agents weigh what past customers say.</p></div>
+    <div><h3>The same details everywhere</h3><p>One name, address and phone number on every listing, so agents know it's all you.</p></div>
+    <div><h3>Answers to real questions</h3><p>Pages on price ranges, timelines and what's included, in your customers' words.</p></div>
+    <div><h3>A product feed, if you sell products</h3><p>Live prices and stock in a feed shopping agents read, such as Google Merchant Center.</p></div>
+    <div><h3>A monthly re-check</h3><p>AI answers change as models and competitors change. Run the free check again each month.</p></div>
+  </div>
+  <p class="aside">One more file comes later: when you have your own agent, it publishes an agent card, the file that tells other agents it can talk.</p>
+</section>
+
+<section class="wrap">
+  <div class="bridge">
+    <div>
+      <h2>Your agent answers what a file can't.</h2>
+      <p class="intro">Your facts page tells an agent your price range. Your own agent can answer "can you start March 3?", hold the date and work out the deal.</p>
+    </div>
+    <div class="bridge-convo">
+      <div class="w c"><div class="w-head"><span class="w-type">Question</span></div><div class="w-fields"><span>Start the week of March 3?</span></div></div>
+      <div class="w b"><div class="w-head"><span class="w-type">Offer</span></div><div class="w-fields"><span>Week of March 3 held</span><span>Until Friday</span></div></div>
+    </div>
+  </div>
+  <p style="margin-top:28px"><a class="btn btn-ink" href="agent.html">Meet your agent</a></p>
+</section>
+
+<div class="wrap">
+  <div class="close">
+    <h2>Run your free check.</h2>
+    <p class="intro">One form. The report comes to your inbox.</p>
+    <div class="close-actions"><a class="btn btn-lime" href="#check">Check my business, free</a><a class="btn btn-line" href="#fix">Copy the prompt</a></div>
+  </div>
+</div>
+
+</main>
+
+<div class="wrap"><hr class="rule"></div>
+<footer class="wrap">
+  <div><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 124 80" aria-hidden="true"><path d="M33 4 H55 V26 A22 22 0 1 1 33 4 Z" fill="#17181b"/><path d="M33 23 Q41 33 49 23" stroke="#8f9bf0" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M91 18 H69 V40 A22 22 0 1 0 91 18 Z" fill="#17181b"/><path d="M75 37 Q83 47 91 37" stroke="#d6f84c" stroke-width="6.5" fill="none" stroke-linecap="round"/><ellipse cx="62" cy="74" rx="44" ry="3.6" fill="#8f9bf0" opacity=".55"/></svg>DoubleThankYou</a><p>Win and retain customers in the agentic economy.</p></div>
+  <div><h4>Product</h4><ul><li><a href="ai-visibility.html">AI visibility check, free</a></li><li><a href="agent.html">Your agent</a></li><li><a href="exchange.html">The exchange</a></li></ul></div>
+  <div><h4>Learn</h4><ul><li><a href="playbooks.html">Playbooks</a></li><li><a href="index.html#faq">Questions</a></li><li><a href="developers.html">For developers</a></li><li><a href="https://agenticeconomy.substack.com">Writing on Substack</a></li></ul></div>
+  <div><h4>Talk to us</h4><ul><li><a href="early-access.html">Join early access</a></li><li><a href="mailto:hello@doublethankyou.com">hello@doublethankyou.com</a></li></ul></div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
