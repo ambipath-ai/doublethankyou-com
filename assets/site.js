@@ -1,20 +1,16 @@
 (function () {
   var TO = "hello@doublethankyou.com";
 
-  // Free check forms: until the check service exists, the request goes to us by email.
+  // Free check forms: send the visitor to the live check with their site filled in.
+  // Only the website goes in the URL. The email is asked for on the check's own page.
+  var CHECK = "https://check.doublethankyou.com/";
   document.querySelectorAll("form[data-check]").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var site = form.querySelector("[name=site]").value.trim();
-      var email = form.querySelector("[name=email]").value.trim();
       var note = form.parentNode.querySelector(".form-note");
-      if (!site || !email) {
-        note.textContent = "Add your website and your email, and we'll send your report there.";
-        return;
-      }
-      var body = "Please run the free agent check.\n\nWebsite: " + site + "\nSend the report to: " + email;
-      window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent("Free check: " + site) + "&body=" + encodeURIComponent(body);
-      note.textContent = "Your email app should open with the request ready to send. Your report arrives at " + email + ".";
+      if (!site) { if (note) note.textContent = "Add your website to check it."; return; }
+      window.location.href = CHECK + "?site=" + encodeURIComponent(site.slice(0, 2048));
     });
   });
 
