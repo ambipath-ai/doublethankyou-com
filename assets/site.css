@@ -446,3 +446,31 @@ section.group + section.play { padding-top: 48px; }
 .rules-ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .rules-ul li { padding: 10px 0; border-top: 1px solid #2f3136; font-size: 16px; line-height: 1.45; color: #e7e8ea; }
 .rules-ul li:first-child { border-top: 0; padding-top: 0; }
+
+/* AI visibility guide */
+.guide-toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+.guide-toc a { font-size: 14px; text-decoration: none; color: var(--ink); background: var(--wash); border-radius: 999px; padding: 8px 14px; }
+.guide-toc a:hover, .guide-toc a:focus-visible { background: var(--lime); }
+.guide h2.part { border-bottom: 1.5px solid var(--ink); padding-bottom: 14px; }
+.gstep { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 0 24px; padding: 36px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.gnum { width: 44px; height: 44px; border-radius: 50%; background: var(--lime); display: grid; place-items: center; font-weight: 700; font-size: 18px; }
+.gstep > div:last-child { max-width: 46em; }
+.gstep h3 { font-size: 24px; line-height: 1.2; margin: 6px 0 10px; }
+.gstep .time { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: 13px; font-weight: 500; color: var(--body); background: var(--peri); border-radius: 999px; padding: 3px 10px; }
+.gstep p, .gstep li { color: var(--body); font-size: 17px; }
+.gstep ol { padding-left: 22px; margin: 12px 0; }
+.gstep ol li { margin: 8px 0; }
+.gstep .gcheck { background: var(--wash); border-radius: 12px; padding: 12px 16px; margin-top: 16px; }
+.gstep .gnote { margin-top: 14px; }
+.bots { width: 100%; border-collapse: collapse; font-size: 15px; margin: 14px 0; }
+.bots th, .bots td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.bots th { font-weight: 600; color: var(--ink); }
+#s14 { scroll-margin-top: 90px; }
+@media (max-width: 560px) {
+  .gstep { grid-template-columns: minmax(0, 1fr); }
+  .gnum { margin-bottom: 8px; }
+  .bots thead { display: none; }
+  .bots tr { display: grid; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .bots td { border: 0; padding: 2px 0; }
+  .bots td::before { content: attr(data-l) ": "; font-weight: 600; color: var(--ink); }
+}

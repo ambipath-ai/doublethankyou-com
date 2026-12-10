@@ -21,6 +21,10 @@
   // Early access form
   var ea = document.getElementById("early-access-form");
   if (ea) {
+    // A report's "walk through" button links here with ?want=walkthrough&site=<domain>.
+    var qs = new URLSearchParams(location.search), want = document.getElementById("ea-want");
+    if (want && qs.get("want") && want.querySelector('option[value="' + qs.get("want").replace(/[^a-z]/g, "") + '"]')) want.value = qs.get("want");
+    if (qs.get("site") && ea.Website && !ea.Website.value) ea.Website.value = qs.get("site").slice(0, 200);
     ea.addEventListener("submit", function (e) {
       e.preventDefault();
       var f = new FormData(ea), lines = [];
